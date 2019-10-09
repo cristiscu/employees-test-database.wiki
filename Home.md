@@ -1,6 +1,12 @@
+
 # Employees Test Database
 
 _**EmployeesQX**_ is a very simple database to be used for testing in relational database systems. It is inspired from similar test databases included in Oracle, MySQL or other database systems over the years. Download SQL scripts and some ready-to-use binary database files.
+
+# Changelog
+
+ - Added table and column comments/descriptions/remarks.
+ - Added materialized views for Oracle, PostgreSQL, SQL Anywhere, DB2 (as MQT), SQL Server (as indexed views).
 
 # Supported Databases
 
