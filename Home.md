@@ -5,8 +5,8 @@ _**EmployeesQX**_ is a very simple database to be used for testing in relational
 
 # Changelog
 
- - Added table and column comments/descriptions/remarks.
- - Added materialized views for Oracle, PostgreSQL, SQL Anywhere, DB2 (as MQT), SQL Server (as indexed views).
+ - Added **materialized views** for Oracle, PostgreSQL, SQL Anywhere, DB2 (as MQT), SQL Server (as indexed views).
+ - Added table and column **comments/descriptions/remarks**.
 
 # Supported Databases
 
