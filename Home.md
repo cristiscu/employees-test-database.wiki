@@ -5,6 +5,7 @@ _**EmployeesQX**_ is a very simple database to be used for testing in relational
 
 # Changelog
 
+ - Added **referential constraints** for most databases (as ON DELETE/UPDATE foreign key clauses).
  - Added **materialized views** for Oracle, PostgreSQL, SQL Anywhere, DB2 (as MQT), SQL Server (as indexed views).
  - Added table and column **comments/descriptions/remarks**.
 
